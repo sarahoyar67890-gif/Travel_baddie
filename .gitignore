@@ -1,0 +1,21 @@
+# Environment
+.env
+venv/
+.venv/
+
+# Database
+travel.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
